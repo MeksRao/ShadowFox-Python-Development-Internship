@@ -1,21 +1,37 @@
-# ShadowFox Beginner Task 1
+# ShadowFox Python Development Internship
 
-Each selected section is in its own Python file so you can run and review them separately:
+Completed the Beginner and Intermediate tasks.
 
-1. `01_variables.py`
-2. `02_numbers.py`
-3. `03_justice_league_list.py`
-4. `04_if_conditions.py`
-5. `05_for_loops.py`
+## Repository structure
 
-## Run in VS Code
+- `Beginner/` — five beginner task scripts
+- `Intermediate/` — Hangman and Web Scraper projects
 
-Open a file and click **Run Python File** in the upper right. The if-condition and for-loop files ask for input in the integrated terminal.
+## Run beginner tasks
 
-You can also use the integrated terminal from this folder, for example:
+Open a script from `Beginner/` in VS Code and select **Run Python File**. You can also use the terminal from the repository root:
 
 ```bash
-python3 01_variables.py
+python3 Beginner/01_variables.py
+python3 Beginner/02_numbers.py
+python3 Beginner/03_justice_league_list.py
+python3 Beginner/04_if_conditions.py
+python3 Beginner/05_for_loops.py
 ```
 
-Change the filename to run a different section. No third-party packages are needed.
+## Run intermediate tasks
+
+Hangman:
+
+```bash
+python3 Intermediate/Hangman/hangman.py
+```
+
+Web Scraper:
+
+```bash
+python3 -m pip install -r Intermediate/Web_Scraper/requirements.txt
+python3 Intermediate/Web_Scraper/scraper.py
+```
+
+The scraper saves its results in `Intermediate/Web_Scraper/scraped_data.csv`.
