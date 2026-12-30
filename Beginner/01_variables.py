@@ -7,6 +7,7 @@ def main():
     print(f"Data type of pi: {type(pi).__name__}")
 
     # 'for' is a reserved Python keyword and cannot be used as a variable name.
+    # for = 4 -> SyntaxError: invalid syntax
     for_value = 4
     print("'for' is reserved; use a different variable name such as for_value.")
     print(f"for_value = {for_value}")
