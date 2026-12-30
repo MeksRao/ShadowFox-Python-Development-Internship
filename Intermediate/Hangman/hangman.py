@@ -7,6 +7,24 @@ WORDS = {
     "things": ["keyboard", "umbrella", "bicycle", "notebook", "sandwich"],
 }
 
+HINTS = {
+    "elephant": "A large mammal with a trunk.",
+    "giraffe": "A tall animal with a very long neck.",
+    "dolphin": "A smart sea mammal that uses clicks to communicate.",
+    "penguin": "A flightless bird that waddles and swims.",
+    "kangaroo": "An Australian animal that hops and carries its young in a pouch.",
+    "mountain": "A very high landform with steep sides.",
+    "island": "Land surrounded by water.",
+    "desert": "A dry region that gets very little rain.",
+    "village": "A small community smaller than a town.",
+    "library": "A place where people borrow books.",
+    "keyboard": "A device with keys used to type on a computer.",
+    "umbrella": "An object opened overhead to keep off rain.",
+    "bicycle": "A two-wheeled vehicle powered by pedaling.",
+    "notebook": "A book of blank or lined pages for writing.",
+    "sandwich": "Food made with filling between slices of bread.",
+}
+
 HANGMAN_PICTURES = [
     """
      +---+
@@ -110,7 +128,7 @@ def play_round():
                 print("You already used your hint.")
             else:
                 hint_used = True
-                print(f"Hint: the word has {len(word)} letters and starts with '{word[0]}'.")
+                print(f"Hint: {HINTS[word]}")
             continue
 
         if len(guess) != 1 or not guess.isalpha():

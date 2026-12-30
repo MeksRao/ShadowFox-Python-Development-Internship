@@ -12,4 +12,5 @@ A small command-line Hangman game written in Python. It randomly selects a word,
    python3 hangman.py
    ```
 
-Type one letter per guess. Type `hint` once per round to see the word length and first letter.
+Type one letter per guess. Type `hint` once per round to reveal a clue about the
+word. Each word has its own clue, and the hint can be used only once per round.
