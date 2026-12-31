@@ -1,4 +1,4 @@
-# ShadowFox Python Development Internship
+# ShadowFox Python Development Internship Task
 
 Completed the Beginner and Intermediate tasks.
 
